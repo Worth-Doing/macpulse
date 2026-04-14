@@ -1,6 +1,6 @@
 {
   "name": "macpulse",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Next-gen Mac system monitor — real-time CPU, RAM, GPU, disk, network, battery in a beautiful interactive terminal UI",
   "main": "dist/index.js",
   "bin": {
