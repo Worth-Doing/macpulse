@@ -1,0 +1,31 @@
+{
+  "name": "macpulse",
+  "version": "1.0.0",
+  "description": "Next-gen Mac system monitor — real-time CPU, RAM, GPU, disk, network, battery in a beautiful interactive terminal UI",
+  "main": "dist/index.js",
+  "bin": {
+    "macpulse": "dist/index.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["macos", "system-monitor", "cli", "terminal", "cpu", "ram", "gpu", "battery", "htop", "top", "performance", "dashboard", "tui", "worthdoing"],
+  "author": "WorthDoing AI <admin@worthdoing.ai>",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Worth-Doing/macpulse" },
+  "homepage": "https://github.com/Worth-Doing/macpulse",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": { "node": ">=18.0.0" },
+  "os": ["darwin"]
+}
